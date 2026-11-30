@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-weapp/
+dist-qq/
+share-qr.png
+share-url.txt
+分享给手机.cmd
+data/*.json
+!data/.keep
+*.log
+.env
+.env.local

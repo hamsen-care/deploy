@@ -1,0 +1,24 @@
+{
+  "appId": "com.maanshan.mahjong",
+  "appName": "马鞍山麻将",
+  "webDir": "public",
+  "server": {
+    "cleartext": true,
+    "androidScheme": "https",
+    "allowNavigation": [
+      "localhost",
+      "127.0.0.1",
+      "*.onrender.com",
+      "*.trycloudflare.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0a1d2e"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}

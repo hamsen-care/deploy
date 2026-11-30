@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: maanshan-mahjong
+    rootDir: .
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
